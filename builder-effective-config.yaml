@@ -1,0 +1,30 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.jiteshk50.chalkstudio
+productName: ChalkStudio
+icon: images/ChalkStudio.png
+files:
+  - filter:
+      - dist/**/*
+      - dist-electron/**/*
+      - images/ChalkStudio.png
+      - package.json
+win:
+  target:
+    - nsis
+  icon: images/ChalkStudio.png
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+mac:
+  target:
+    - dmg
+  category: public.app-category.education
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Education
+electronVersion: 33.4.11
