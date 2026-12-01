@@ -95,8 +95,8 @@ nsis:
       !insertmacro MUI_LANGUAGE "Vietnamese"
     !macroend
 
-    !include "C:\Users\jites\AppData\Local\Temp\t-UF9efc\0-messages.nsh"
-    !include "C:\Users\jites\AppData\Local\Temp\t-UF9efc\1-messages.nsh"
+    !include "C:\Users\jites\AppData\Local\Temp\t-4rQM5z\0-messages.nsh"
+    !include "C:\Users\jites\AppData\Local\Temp\t-4rQM5z\1-messages.nsh"
     !addplugindir /x86-unicode "C:\Users\jites\AppData\Local\electron-builder\Cache\nsis\nsis-resources-3.4.1\plugins\x86-unicode"
 
     Var newStartMenuLink
