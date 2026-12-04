@@ -1,8 +1,8 @@
 version: 0.1.0
 files:
   - url: ChalkStudio-Setup-0.1.0.exe
-    sha512: uUGPkV5lDKrzY40dtfg+jhkshl6FR638bDl+ktuE2bbj5sigtXXKRrjuLVBRIdCqLrnD+ePdK3MqnilaPMrjaA==
-    size: 106829062
+    sha512: wJzIMfduNiz1Mu/aVI10NSCiuxWUqIzFbqueuupN+IDWiRzm3ca2ka0AYp27YdwrTsFx5Kg6B6Stjb6N3peHgg==
+    size: 103048622
 path: ChalkStudio-Setup-0.1.0.exe
-sha512: uUGPkV5lDKrzY40dtfg+jhkshl6FR638bDl+ktuE2bbj5sigtXXKRrjuLVBRIdCqLrnD+ePdK3MqnilaPMrjaA==
-releaseDate: '2026-11-29T18:09:45.632Z'
+sha512: wJzIMfduNiz1Mu/aVI10NSCiuxWUqIzFbqueuupN+IDWiRzm3ca2ka0AYp27YdwrTsFx5Kg6B6Stjb6N3peHgg==
+releaseDate: '2026-12-04T19:43:19.477Z'
